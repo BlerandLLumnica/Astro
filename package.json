@@ -1,0 +1,14 @@
+{
+  "name": "astro-desktop",
+  "version": "1.0.0",
+  "description": "Astro voice assistant desktop app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Astro",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^42.4.0"
+  }
+}
